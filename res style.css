@@ -8,7 +8,7 @@
 /* CSS Starts here */
 #header {
   background-color: rgb(7, 79, 71);
-  border: 2px solid rgb(217, 217, 47);
+  border: 2px solid rgb(212, 212, 38);
   padding: 20px;
 }
 #header h1 {
@@ -30,7 +30,7 @@
 }
 #navbar a:link,
 #navbar a:visited {
-  color: blue;
+  color: rgb(6, 6, 247);
 }
 
 a:hover {
@@ -48,10 +48,10 @@ a:hover {
 }
 
 h2 {
-  color: rgb(199, 30, 9);
+  color: rgb(199, 38, 16);
 }
 h3 {
-  color: rgb(12, 172, 42);
+  color: rgb(20, 177, 49);
 }
 
 body {
